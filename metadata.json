@@ -1,0 +1,6 @@
+{
+  "name": "H2O OUTFITS - Premium Pakistani Fashion",
+  "description": "Premium Pakistani clothing store featuring Women's and Men's Eastern & Western Wear, Co-Ord Sets, Maxi Dresses, Tracksuits, and Cash on Delivery across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
